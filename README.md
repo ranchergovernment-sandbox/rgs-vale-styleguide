@@ -2,11 +2,14 @@
 - [Table of Contents](#table-of-contents)
 - [RGS Vale Style Guide](#rgs-vale-style-guide)
   - [Rules](#rules)
+  - [Dictionaries](#dictionaries)
 - [How To Use This Repository](#how-to-use-this-repository)
   - [Sample Configuration](#sample-configuration)
 
 
 # RGS Vale Style Guide
+__The pitch:__ Use this repository in your Vale lint process to ensure your documents have correct spelling, prose, and documentation style.   
+
 This repository is a Vale compatible style package based off of SUSE's own package. This repository can be consumed by any author via Vale to ensure consistency in tone, and style while also providing a simple spell check. 
 
 
@@ -30,6 +33,13 @@ All rules are documented in the `docs/rules` directory, each rule has a severity
 - [Usage](./docs/rules/Usage.md)
 - [Will](./docs/rules/Will.md)
 - [Wordiness](./docs/rules/Wordiness.md)
+
+
+## Dictionaries  
+This stlye guide comes with three dictionaries:  
+- en_US: A standard US English dictionary.  
+- SUSE: A custom SUSE dictionary, pulled from an upstream SUSE Vale syle guide.
+- RGS: An RGS custom dictionary.
 
 
 # How To Use This Repository  

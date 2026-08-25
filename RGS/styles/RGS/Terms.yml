@@ -1,7 +1,7 @@
 extends: substitution
 message: Use '%s' instead of '%s'
 link: https://github.com/ranchergovernment-sandbox/rgs-vale-styleguide/blob/main/docs/rules/Terms.md
-level: error
+level: warning
 ignorecase: false
 swap:
   (?<!\S)sd|(?<!\S)SD|solidstate drive|solid state drive|solid-state disk|solid-state disk drive|solid state disc: solid-state drive|SSD
@@ -17,7 +17,6 @@ swap:
   autologin|auto-login: auto login
   B\.T\.R\.F\.S|Better FS|BTRFS|btrfs: Btrfs
   back door: backdoor|trap door|wormhole
-  back end|backend: back-end
   baremetal|bare-metal: bare metal
   black hat hacker: unethical hacker|unethical attacker
   blacklist: blocklist|denylist|ignorelist
@@ -26,6 +25,7 @@ swap:
   carrier-grade: carrier grade|carrier class
   ChangeLog|change-log|change log: changelog
   Chroot-script: chroot script
+  cronjobs?: cron job
   cloud-native: cloud native
   cold plug|cold-plug|coldadd|coldswap: coldplug
   cold-plugging|cold plugging|coldswapping|coldadding: coldplugging
@@ -51,7 +51,6 @@ swap:
   filesystem|file-system: file system
   Fpga: FPGA
   frame-buffer|frame buffer: framebuffer
-  front end|frontend: front-end
   Gen-ai|gen-ai|Gen-AI|gen-AI|genAI: GenAI|generative artificial intelligence|generative AI
   geo-cluster|geocluster: geo cluster|geographic cluster|geographically dispersed cluster|multi-site cluster
   Gimp|gimp: GIMP
@@ -63,7 +62,6 @@ swap:
   grandfathered: legacy status
   hamburger menu: three-line menu
   hardlink|hard-link: hard link
-  hostname: host name
   hot-plug|hotadd: hotswap
   hotadding|hot-plugging: hotswapping
   hotadd|hot-plug|hot plug: hotplug
@@ -101,7 +99,6 @@ swap:
   on premise|on prem|on-prem|on-premise: on-premises
   Php: PHP
   Platform as a Service: PaaS|Platform-as-a-Service
-  plug in|plugin: plug-in
   POSTSCRIPT|Postscript|postscript: PostScript
   POWER8: ppc64|IBM Power|ppc64le|POWER
   Problem Temporary Fix: PTF|Program Temporary Fix
