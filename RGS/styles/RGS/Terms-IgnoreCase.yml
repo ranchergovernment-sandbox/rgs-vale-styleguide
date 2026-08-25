@@ -1,7 +1,7 @@
 extends: substitution
 message: Use '%s' instead of '%s'
 link: https://github.com/ranchergovernment-sandbox/rgs-vale-styleguide/blob/main/docs/rules/Terms-IgnoreCase.md
-level: error
+level: warning
 ignorecase: true
 swap:
   32 Bit|32 bit|32-Bit|32Bit|32bit: 32-bit
@@ -15,7 +15,6 @@ swap:
   meta data|meta-data|metadatas: metadata
   patch-levels?|patchlevels?: patch level
   path-names?|pathnames?: path name
-  plugins?: plug-in
   pop ups?|popups?: pop-up
   printer queues?|printing queues?: print queue
   printer spoolers?|printing spoolers?: print spooler
@@ -31,4 +30,3 @@ swap:
   tool chains?|tool-chains?: toolchain
   tool tips?|tool-tips?: tooltip
   use-cases?|usecases?: use case
-  user-names?|usernames?: user name
