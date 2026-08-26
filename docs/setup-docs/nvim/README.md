@@ -89,6 +89,7 @@ vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, opts)
 ```
 
 * This allows you to type `\q` when working in `nvim` to see a list of warnings, suggestions, and errors.
+* You can switch between views using `ctrl+ww`.
 * You can move through the suggestions, warnings, and errors by pressing `n`.
 * You can exit the diagnostic screen by entering `:q!`.
 
