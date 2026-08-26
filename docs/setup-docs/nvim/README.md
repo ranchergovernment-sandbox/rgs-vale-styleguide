@@ -13,7 +13,7 @@ brew install neovim
 
 ## Neovim Configuration
 
-When installed via `brew`, you need to configure an `init.lua` file in your home directory (`~/.config/nvim/init.lua`). This is the main `nvim` configuration file and load Vale as your linter. You can use the following code block:
+When installed via `brew`, you need to configure an `init.lua` file in your home directory (`~/.config/nvim/init.lua`). This is the main `nvim` configuration file. You can load Vale as your linter from here. You can use the following code block:
 
 ```lua
 -- Plugin Manager Setup (lazy.nvim)
@@ -95,11 +95,11 @@ vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, opts)
 
 ## Configure Vale
 
-Vale uses a `.vale.ini` file as other documentation in this repository has mentioned. The following configuration alerts to everything: suggestions, warnings, and errors:
+Vale uses a `.vale.ini` file as other documentation in this repository has mentioned. The following configuration alerts to everything, suggestions, warnings, and errors:
 
 ```toml
-StylesPath = {$PATH_TO_RGS_STYLES}/RGS/styles
-Packages = {$PATH_TO_ZIP}/RGS-vale.zip
+StylesPath = ${PATH_TO_RGS_STYLES}/RGS/styles
+Packages = ${PATH_TO_ZIP}/RGS-vale.zip
 MinAlertLevel = suggestion
 
 [*.md]
@@ -109,7 +109,7 @@ BasedOnStyles = RGS
 1. Download the `.zip` file from [the releases page](https://github.com/ranchergovernment-sandbox/rgs-vale-styleguide/releases).
 1. Put the `.zip` file somewhere on your local file system and point to with the `Packages` key.
 1. Set the `StylesPath` key to the repository's `RGS/sytles` directory.
-1. Set `MinAlertLevel` to `suggestions` to get style information, regardless of its "level."
+1. Set `MinAlertLevel` to `suggestions` to get style information, regardless of level.
 
 ## Debugging Issues
 
