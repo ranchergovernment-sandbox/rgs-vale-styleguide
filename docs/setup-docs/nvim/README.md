@@ -97,7 +97,7 @@ vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, opts)
 
 Vale uses a `.vale.ini` file as other documentation in this repository has mentioned. The following configuration alerts to everything, suggestions, warnings, and errors:
 
-```text
+```ini
 StylesPath = <PATH_TO_RGS_VALE_REPO>/RGS/styles
 Packages = <PATH_TO_ZIP_FILE>/RGS-vale.zip
 MinAlertLevel = suggestion
